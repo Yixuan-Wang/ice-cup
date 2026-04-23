@@ -1,0 +1,3 @@
+# Override: relax vllm's transformers<5 upper bound to allow transformers 5.x
+# Usage: uv pip install --python .venv-transformers5 -e . --overrides overrides/transformers5.txt
+transformers>=5.0,<6.0
