@@ -1,14 +1,15 @@
 [project]
 name = "ice-cup-sgl"
-version = "0.5.9+cu128"
+version = "0.5.10+cu128"
 requires-python = ">=3.10"
 license = { file = "../LICENSE" }
 dependencies = [
-    "flashinfer-cubin==0.6.3",
-    "flashinfer-python==0.6.3",
-    "flashinfer-jit-cache==0.6.3+cu128",
+    "flashinfer-cubin==0.6.7.post2",
+    "flashinfer-python==0.6.7.post2",
+    "flashinfer-jit-cache==0.6.7.post2+cu128",
     "torch==2.9.1",
-    "sglang==0.5.9",
+    "sglang==0.5.10",
+    "flash-attn-4>=4.0.0b4", # Allow flash-attn-4 prerelease versions
 ]
 
 [tool.uv]
